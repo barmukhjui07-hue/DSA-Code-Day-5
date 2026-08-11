@@ -11,3 +11,7 @@ Daily tracking of DSA problems, C++ implementation, and core concepts.
 * Writing clean, reusable function definitions to minimize duplicate code (`DRY` principle).
 * Combining helper boolean functions with iterative loops to solve composite problems.
 * Structuring function declarations with appropriate return types (`int`, `bool`).
+
+~~ 💡 Key Takeaways:
+* **Code Reusability:** Creating a modular `isPrime(n)` helper function allows you to test individual numbers and easily extend it to list all primes up to $N$.
+* **Base Case Safeguards:** Returning early on invalid or edge inputs (e.g., numbers $\le 1$ are not prime) avoids unnecessary loop execution and logically incorrect results.
