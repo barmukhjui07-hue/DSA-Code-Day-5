@@ -1,2 +1,2 @@
-# DSA-Code-Day-5
-Functions, Modular Programming &amp; Problem-Solving with Loops
+~~ 🚀 Data Structures & Algorithms Showcase:
+Daily tracking of DSA problems, C++ implementation, and core concepts.
