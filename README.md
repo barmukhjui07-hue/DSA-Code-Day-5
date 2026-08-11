@@ -15,3 +15,9 @@ Daily tracking of DSA problems, C++ implementation, and core concepts.
 ~~ 💡 Key Takeaways:
 * **Code Reusability:** Creating a modular `isPrime(n)` helper function allows you to test individual numbers and easily extend it to list all primes up to $N$.
 * **Base Case Safeguards:** Returning early on invalid or edge inputs (e.g., numbers $\le 1$ are not prime) avoids unnecessary loop execution and logically incorrect results.
+
+~~ ⚙️ How to Run:
+1. Open terminal in your code directory.
+2. Compile any file using `g++`:
+   ```bash
+   g++ Functions/Day5_b_PrimeCheck.cpp -o PrimeCheck
